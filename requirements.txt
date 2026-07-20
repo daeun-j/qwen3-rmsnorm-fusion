@@ -1,0 +1,28 @@
+# Qwen3-480B RMSNorm+Linear fusion + GPTQ W4A16 + SGLang pipeline.
+# Python 3.10-3.12 (NOT 3.13/3.14 -- transformers HfArgumentParser breaks on
+# 3.14's argparse). All GPU paths target H100 (SM90) / Blackwell (SM100/SM120).
+#
+# torch + sglang are installed separately in setup_runtime_8gpu.sh (CUDA wheels),
+# so they are intentionally NOT pinned here.
+
+# --- Core HF stack ---
+transformers>=4.51.0        # Qwen3 / Qwen3-MoE architecture support
+accelerate>=0.34.0          # device_map=auto sharded loading for big checkpoints
+safetensors>=0.4.3          # shard-streaming read/write of fused checkpoints
+
+# --- Quantization (GPTQ W4A16) ---
+llmcompressor>=0.4          # GPTQ oneshot; `oneshot` is a top-level export in >=0.4
+compressed-tensors>=0.7.0   # W4A16 serialization (SGLang/vLLM load this directly)
+
+# --- Data / download / eval ---
+hf_transfer>=0.1.6          # fast HF downloads (HF_HUB_ENABLE_HF_TRANSFER=1)
+huggingface_hub>=0.25.0     # `hf` CLI for download/upload
+datasets>=2.19.0            # calibration + wikitext perplexity
+lm-eval>=0.4.3              # optional downstream accuracy harness
+numpy>=1.26.0               # numerics / benchmark aggregation
+sentencepiece>=0.2.0        # Qwen tokenizer dependency
+protobuf>=4.0               # tokenizer/config parsing
+
+# NOTE: do NOT install torchvision -- it is unused here and a torch/torchvision
+# version mismatch makes `import transformers` crash ("torchvision::nms does not
+# exist"). setup_runtime_8gpu.sh explicitly removes it.

@@ -1,0 +1,2586 @@
+{
+  "baseline": {
+    "label": "non-fused",
+    "model_id": "/workspace/qwen-nvfp4-bench/models/non-fused",
+    "n": 364,
+    "syntax_valid_pct": 97.25,
+    "empty_pct": 0.0,
+    "mean_repetition_ratio": 0.045,
+    "mean_output_chars": 618.0,
+    "pass@1_pct": 89.29
+  },
+  "candidate": {
+    "label": "fused",
+    "model_id": "/workspace/qwen-nvfp4-bench/models/fused",
+    "n": 364,
+    "syntax_valid_pct": 90.66,
+    "empty_pct": 0.0,
+    "mean_repetition_ratio": 0.0239,
+    "mean_output_chars": 497.2,
+    "pass@1_pct": 74.73
+  },
+  "comparison": {
+    "n_common": 364,
+    "exact_match_pct": 4.95,
+    "mean_similarity": 0.5548,
+    "median_similarity": 0.5372,
+    "pass_agreement_pct": 83.79,
+    "baseline_pass_candidate_fail": 56
+  },
+  "per_problem": [
+    {
+      "task_id": "HumanEval/139",
+      "similarity": 0.9062,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/123",
+      "similarity": 0.8762,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/105",
+      "similarity": 0.3747,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/10",
+      "similarity": 0.0733,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/148",
+      "similarity": 0.5939,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/153",
+      "similarity": 0.2727,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/117",
+      "similarity": 0.0573,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/143",
+      "similarity": 0.4763,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/91",
+      "similarity": 0.528,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/118",
+      "similarity": 0.3284,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/137",
+      "similarity": 0.7816,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/106",
+      "similarity": 0.8923,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/87",
+      "similarity": 0.7352,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/53",
+      "similarity": 0.2362,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/156",
+      "similarity": 0.9501,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/72",
+      "similarity": 0.5829,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/80",
+      "similarity": 0.7786,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/154",
+      "similarity": 0.6388,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/162",
+      "similarity": 0.5266,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/68",
+      "similarity": 1.0,
+      "exact_match": true,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/41",
+      "similarity": 0.8869,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/74",
+      "similarity": 0.3923,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/64",
+      "similarity": 0.4792,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/128",
+      "similarity": 1.0,
+      "exact_match": true,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/5",
+      "similarity": 0.7422,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/88",
+      "similarity": 0.7625,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/114",
+      "similarity": 0.4726,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/16",
+      "similarity": 0.9871,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/110",
+      "similarity": 0.9381,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/109",
+      "similarity": 0.1919,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/133",
+      "similarity": 0.8583,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/158",
+      "similarity": 0.7757,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/75",
+      "similarity": 0.3237,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/116",
+      "similarity": 0.7762,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/146",
+      "similarity": 0.6572,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/13",
+      "similarity": 0.9042,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/84",
+      "similarity": 0.7246,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/99",
+      "similarity": 0.5461,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/42",
+      "similarity": 1.0,
+      "exact_match": true,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/126",
+      "similarity": 0.5371,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/150",
+      "similarity": 0.6273,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/161",
+      "similarity": 0.8982,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/83",
+      "similarity": 0.2087,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/1",
+      "similarity": 0.1342,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/94",
+      "similarity": 0.421,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/2",
+      "similarity": 0.5898,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/71",
+      "similarity": 0.7713,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/138",
+      "similarity": 0.554,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/54",
+      "similarity": 1.0,
+      "exact_match": true,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/11",
+      "similarity": 0.739,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/39",
+      "similarity": 0.8446,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/48",
+      "similarity": 1.0,
+      "exact_match": true,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/37",
+      "similarity": 0.774,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/52",
+      "similarity": 0.8344,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/131",
+      "similarity": 0.9496,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/97",
+      "similarity": 0.899,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/111",
+      "similarity": 0.4618,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/145",
+      "similarity": 0.9138,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/23",
+      "similarity": 1.0,
+      "exact_match": true,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/44",
+      "similarity": 1.0,
+      "exact_match": true,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/102",
+      "similarity": 0.715,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/92",
+      "similarity": 0.9043,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/38",
+      "similarity": 0.9965,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/36",
+      "similarity": 0.8651,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/50",
+      "similarity": 0.9846,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/89",
+      "similarity": 0.7692,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/20",
+      "similarity": 0.6109,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/9",
+      "similarity": 0.9013,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/34",
+      "similarity": 0.511,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/27",
+      "similarity": 0.5099,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/129",
+      "similarity": 0.2082,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/90",
+      "similarity": 0.8959,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/25",
+      "similarity": 1.0,
+      "exact_match": true,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/43",
+      "similarity": 1.0,
+      "exact_match": true,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/135",
+      "similarity": 0.7596,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/8",
+      "similarity": 0.7472,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/40",
+      "similarity": 0.668,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/144",
+      "similarity": 0.8505,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/159",
+      "similarity": 0.8367,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/22",
+      "similarity": 0.9467,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/19",
+      "similarity": 0.6796,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/140",
+      "similarity": 0.8454,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/108",
+      "similarity": 0.5963,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/141",
+      "similarity": 0.5123,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/107",
+      "similarity": 0.3371,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/100",
+      "similarity": 0.9566,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/4",
+      "similarity": 0.8639,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/103",
+      "similarity": 0.9893,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/79",
+      "similarity": 0.8596,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/55",
+      "similarity": 0.0881,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/93",
+      "similarity": 0.447,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/17",
+      "similarity": 0.9943,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/85",
+      "similarity": 0.5902,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/98",
+      "similarity": 0.9222,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/3",
+      "similarity": 1.0,
+      "exact_match": true,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/132",
+      "similarity": 0.3371,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/130",
+      "similarity": 0.3753,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/15",
+      "similarity": 0.9854,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/119",
+      "similarity": 0.5418,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/30",
+      "similarity": 0.8912,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/66",
+      "similarity": 0.8651,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/35",
+      "similarity": 0.9217,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/136",
+      "similarity": 0.9437,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/81",
+      "similarity": 0.9385,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/151",
+      "similarity": 0.9624,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/28",
+      "similarity": 0.4214,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/82",
+      "similarity": 0.1512,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/18",
+      "similarity": 0.7995,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/6",
+      "similarity": 1.0,
+      "exact_match": true,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/67",
+      "similarity": 0.8365,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/65",
+      "similarity": 0.651,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/112",
+      "similarity": 0.1961,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/24",
+      "similarity": 1.0,
+      "exact_match": true,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/155",
+      "similarity": 0.6971,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/160",
+      "similarity": 0.7931,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/57",
+      "similarity": 0.7778,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/21",
+      "similarity": 0.7724,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/124",
+      "similarity": 0.2741,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/134",
+      "similarity": 0.608,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/122",
+      "similarity": 0.5607,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/47",
+      "similarity": 0.5845,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/0",
+      "similarity": 0.7323,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/60",
+      "similarity": 1.0,
+      "exact_match": true,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/70",
+      "similarity": 0.605,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/62",
+      "similarity": 0.0542,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/147",
+      "similarity": 0.7126,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/45",
+      "similarity": 0.9783,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/86",
+      "similarity": 0.7914,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/63",
+      "similarity": 0.9058,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/125",
+      "similarity": 0.9379,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/26",
+      "similarity": 0.8891,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/51",
+      "similarity": 0.9988,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/101",
+      "similarity": 0.8352,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/49",
+      "similarity": 0.7031,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/142",
+      "similarity": 0.74,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/96",
+      "similarity": 1.0,
+      "exact_match": true,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/149",
+      "similarity": 0.6863,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/61",
+      "similarity": 0.7814,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/12",
+      "similarity": 0.8443,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/32",
+      "similarity": 0.5044,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/56",
+      "similarity": 0.9864,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/46",
+      "similarity": 0.9516,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/58",
+      "similarity": 0.998,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/14",
+      "similarity": 0.7162,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/73",
+      "similarity": 0.9966,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/152",
+      "similarity": 0.9903,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/157",
+      "similarity": 0.748,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/115",
+      "similarity": 0.4026,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/31",
+      "similarity": 0.8568,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/104",
+      "similarity": 0.724,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/77",
+      "similarity": 0.2569,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/76",
+      "similarity": 0.8087,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/7",
+      "similarity": 1.0,
+      "exact_match": true,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/163",
+      "similarity": 0.7512,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/69",
+      "similarity": 0.9111,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/113",
+      "similarity": 0.44,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/127",
+      "similarity": 0.926,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/121",
+      "similarity": 0.6452,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/78",
+      "similarity": 0.3115,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/120",
+      "similarity": 0.3705,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/59",
+      "similarity": 0.4916,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/29",
+      "similarity": 0.7054,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "HumanEval/33",
+      "similarity": 0.6729,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "HumanEval/95",
+      "similarity": 0.6732,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/475",
+      "similarity": 0.2625,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/168",
+      "similarity": 0.4431,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/468",
+      "similarity": 0.4732,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/108",
+      "similarity": 0.7391,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/421",
+      "similarity": 0.5286,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/284",
+      "similarity": 0.3979,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/247",
+      "similarity": 0.0184,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/127",
+      "similarity": 0.2988,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/145",
+      "similarity": 0.7085,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/462",
+      "similarity": 0.6476,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/11",
+      "similarity": 0.3896,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/89",
+      "similarity": 0.2623,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/259",
+      "similarity": 0.8405,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/133",
+      "similarity": 0.6637,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/450",
+      "similarity": 0.3135,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/171",
+      "similarity": 0.5009,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/441",
+      "similarity": 0.5179,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/124",
+      "similarity": 0.3027,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/464",
+      "similarity": 0.5944,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/19",
+      "similarity": 0.6077,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/477",
+      "similarity": 0.2829,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/66",
+      "similarity": 0.6667,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/447",
+      "similarity": 0.4678,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/240",
+      "similarity": 0.2914,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/393",
+      "similarity": 0.4475,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/135",
+      "similarity": 1.0,
+      "exact_match": true,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/238",
+      "similarity": 0.4777,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/249",
+      "similarity": 0.3091,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/92",
+      "similarity": 0.0911,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/398",
+      "similarity": 0.4769,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/264",
+      "similarity": 0.2799,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/75",
+      "similarity": 0.5373,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/94",
+      "similarity": 0.5508,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/255",
+      "similarity": 0.2573,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/130",
+      "similarity": 0.2213,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/223",
+      "similarity": 0.2084,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/417",
+      "similarity": 0.4867,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/253",
+      "similarity": 0.6154,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/18",
+      "similarity": 0.3652,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/440",
+      "similarity": 0.1171,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/448",
+      "similarity": 0.2106,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/296",
+      "similarity": 0.1188,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/230",
+      "similarity": 0.3271,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/395",
+      "similarity": 0.2968,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/413",
+      "similarity": 0.9059,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/273",
+      "similarity": 0.1889,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/227",
+      "similarity": 0.3262,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/424",
+      "similarity": 0.4738,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/411",
+      "similarity": 0.1268,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/62",
+      "similarity": 0.2166,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/428",
+      "similarity": 0.273,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/459",
+      "similarity": 0.5166,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/307",
+      "similarity": 0.2128,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/131",
+      "similarity": 0.7926,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/388",
+      "similarity": 0.5664,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/310",
+      "similarity": 0.2426,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/105",
+      "similarity": 0.3743,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/430",
+      "similarity": 0.0956,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/277",
+      "similarity": 0.4474,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/129",
+      "similarity": 0.5516,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/285",
+      "similarity": 0.5167,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/167",
+      "similarity": 0.1314,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/283",
+      "similarity": 0.7146,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/429",
+      "similarity": 0.8254,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/117",
+      "similarity": 0.1598,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/389",
+      "similarity": 0.5673,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/160",
+      "similarity": 0.167,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/392",
+      "similarity": 0.2369,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/412",
+      "similarity": 0.3293,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/229",
+      "similarity": 0.4367,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/442",
+      "similarity": 0.3106,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/294",
+      "similarity": 0.2713,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/286",
+      "similarity": 0.1894,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/300",
+      "similarity": 0.3288,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/58",
+      "similarity": 0.5631,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/409",
+      "similarity": 0.5767,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/248",
+      "similarity": 0.2571,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/256",
+      "similarity": 0.4279,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/276",
+      "similarity": 0.7063,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/88",
+      "similarity": 0.7243,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/292",
+      "similarity": 0.4394,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/407",
+      "similarity": 0.1015,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/250",
+      "similarity": 0.3953,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/170",
+      "similarity": 0.391,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/282",
+      "similarity": 0.4,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/312",
+      "similarity": 0.2619,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/234",
+      "similarity": 0.3681,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/224",
+      "similarity": 0.9903,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/64",
+      "similarity": 0.5214,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/165",
+      "similarity": 0.3089,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/470",
+      "similarity": 0.2623,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/141",
+      "similarity": 0.5947,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/95",
+      "similarity": 0.6105,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/444",
+      "similarity": 0.2861,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/305",
+      "similarity": 0.0321,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/266",
+      "similarity": 0.5826,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/422",
+      "similarity": 0.5451,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/106",
+      "similarity": 0.9829,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/274",
+      "similarity": 0.2326,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/103",
+      "similarity": 0.1317,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/311",
+      "similarity": 0.2658,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/461",
+      "similarity": 0.4608,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/446",
+      "similarity": 0.4903,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/439",
+      "similarity": 0.4676,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/57",
+      "similarity": 0.4055,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/272",
+      "similarity": 0.234,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/80",
+      "similarity": 0.3208,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/166",
+      "similarity": 0.2614,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/226",
+      "similarity": 0.3116,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/432",
+      "similarity": 0.4937,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/163",
+      "similarity": 0.81,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/67",
+      "similarity": 0.1531,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/90",
+      "similarity": 0.6833,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/304",
+      "similarity": 0.0619,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/454",
+      "similarity": 0.2344,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/265",
+      "similarity": 0.4468,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/65",
+      "similarity": 0.9641,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/100",
+      "similarity": 0.2832,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/233",
+      "similarity": 0.5373,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/96",
+      "similarity": 0.5788,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/97",
+      "similarity": 0.5335,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/56",
+      "similarity": 0.4005,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/419",
+      "similarity": 0.525,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/123",
+      "similarity": 0.4441,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/455",
+      "similarity": 0.9691,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/239",
+      "similarity": 0.1129,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/143",
+      "similarity": 0.415,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/463",
+      "similarity": 0.0655,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/83",
+      "similarity": 0.3741,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/267",
+      "similarity": 0.9801,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/262",
+      "similarity": 0.3473,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/473",
+      "similarity": 0.1479,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/297",
+      "similarity": 0.4483,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/12",
+      "similarity": 0.4948,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/406",
+      "similarity": 0.319,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/14",
+      "similarity": 0.2877,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/435",
+      "similarity": 0.2769,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/437",
+      "similarity": 0.3035,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/425",
+      "similarity": 0.5506,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/242",
+      "similarity": 0.2876,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/59",
+      "similarity": 0.7803,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/279",
+      "similarity": 0.37,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/101",
+      "similarity": 0.6769,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/427",
+      "similarity": 0.6,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/394",
+      "similarity": 1.0,
+      "exact_match": true,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/164",
+      "similarity": 0.5727,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/269",
+      "similarity": 0.3071,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/72",
+      "similarity": 0.3843,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/299",
+      "similarity": 0.1674,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/287",
+      "similarity": 0.6174,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/91",
+      "similarity": 0.4779,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/109",
+      "similarity": 0.0887,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/69",
+      "similarity": 0.2318,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/271",
+      "similarity": 0.6544,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/87",
+      "similarity": 0.2049,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/79",
+      "similarity": 0.6095,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/245",
+      "similarity": 0.4552,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/113",
+      "similarity": 0.4332,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/290",
+      "similarity": 0.4853,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/291",
+      "similarity": 0.1538,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/270",
+      "similarity": 0.8435,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/93",
+      "similarity": 0.3467,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/433",
+      "similarity": 0.2315,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/445",
+      "similarity": 0.0728,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/71",
+      "similarity": 0.2155,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/68",
+      "similarity": 0.2674,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/414",
+      "similarity": 0.4908,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/431",
+      "similarity": 0.6601,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/237",
+      "similarity": 0.169,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/396",
+      "similarity": 0.3975,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/17",
+      "similarity": 0.3444,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/434",
+      "similarity": 0.699,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/142",
+      "similarity": 0.5472,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/140",
+      "similarity": 0.3144,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/280",
+      "similarity": 0.5971,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/161",
+      "similarity": 0.3518,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/16",
+      "similarity": 0.5978,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/472",
+      "similarity": 0.4683,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/438",
+      "similarity": 0.2415,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/278",
+      "similarity": 0.564,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/295",
+      "similarity": 0.568,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/125",
+      "similarity": 0.1504,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/301",
+      "similarity": 0.4016,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/410",
+      "similarity": 0.2638,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/235",
+      "similarity": 0.1257,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/456",
+      "similarity": 0.4425,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/293",
+      "similarity": 0.3467,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/281",
+      "similarity": 0.9895,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/268",
+      "similarity": 1.0,
+      "exact_match": true,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/126",
+      "similarity": 0.4635,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/452",
+      "similarity": 0.5302,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/74",
+      "similarity": 0.2169,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": false
+    },
+    {
+      "task_id": "mbpp/476",
+      "similarity": 0.2857,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/400",
+      "similarity": 0.1046,
+      "exact_match": false,
+      "baseline_pass": false,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/70",
+      "similarity": 0.9763,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/420",
+      "similarity": 0.6971,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/401",
+      "similarity": 0.3109,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/418",
+      "similarity": 0.7284,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/390",
+      "similarity": 0.4416,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "task_id": "mbpp/261",
+      "similarity": 0.1903,
+      "exact_match": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    }
+  ],
+  "verdict": {
+    "status": "FLAG",
+    "flags": [
+      "candidate pass@1 >10pp below baseline (possible fusion bug)"
+    ]
+  }
+}
